@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/MOHAMEDELKADY1010/a-uthenticition/static/css/main.2abe3d2f.css",
+    "main.js": "/MOHAMEDELKADY1010/a-uthenticition/static/js/main.ca9c13ac.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/MOHAMEDELKADY1010/a-uthenticition/static/js/453.fd2f0c4a.chunk.js",
+    "index.html": "/MOHAMEDELKADY1010/a-uthenticition/index.html",
+    "main.2abe3d2f.css.map": "/MOHAMEDELKADY1010/a-uthenticition/static/css/main.2abe3d2f.css.map",
+    "main.ca9c13ac.js.map": "/MOHAMEDELKADY1010/a-uthenticition/static/js/main.ca9c13ac.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/MOHAMEDELKADY1010/a-uthenticition/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2abe3d2f.css",
+    "static/js/main.ca9c13ac.js"
+  ]
+}
