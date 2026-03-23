@@ -65,6 +65,14 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/a
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
+<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/bc38f181-cd44-41b4-a7fe-e8291929d5ae" /><img width="1366" height="728" alt="2026-03-23" src="https://github.com/user-attachments/assets/64ac3776-b973-4c6e-921c-f0e4b0ddf92b" />
+<img width="1366" height="728" alt="2026-03-23 (3)" src="https://github.com/user-attachments/assets/23ac6949-207f-48d3-8b0b-407b7a1e4fbd" />
+<img width="1366" height="728" alt="2026-03-23 (2)" src="https://github.com/user-attachments/assets/0b6f68c4-c6d5-433e-9b67-65f563390868" />
+<img width="1366" height="728" alt="2026-03-23 (1)" src="https://github.com/user-attachments/assets/05f99ccb-b9d7-4b25-b6b9-261f4f1d31d4" />
+<img width="1366" height="728" alt="2026-03-23" src="https://github.com/user-attachments/assets/6a400b15-6734-46e4-96d6-fee81f3540c6" />
+<img width="1366" height="728" alt="2026-03-23" src="https://github.com/user-attachments/assets/40c6f872-ffab-47dd-b717-58ad415c6e24" />
+
+
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
